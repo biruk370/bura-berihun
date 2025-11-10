@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: lightpink;
+        }
+        ul{
+         font-size: large;   
+        }
+        li{
+            float: left;
+            background-color: mediumseagreen;
+            padding: 5px 70px;
+        }
+        #copy{
+margin-top: 500px;
+        }
+        li a{
+text-decoration: none;
+margin-top: 0px;
+margin-left: 0px;
+margin-right: 0px;
+width: 100;
+        }
+        li a:hover{
+            background-color: lightgray;
+        }
+        footer{
+        margin-top: 300px;
+        }
+    </style>
+</head>
+<body>
+    <ul type="none">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="AboutUs.html">AboutUs</a></li>
+    <li><a href="ContactUs.html">ContactUs</a></li>
+    <li><a href="Student.html">Student</a></li>
+    <li><a href="Login.html">Login</a></li>
+    <li><a href="Register.html">Register</a></li>
+ </ul> <br /> <br />
+ <form  action="welcom.php" method="post" target="_self">
+            <fieldset>
+                <legend>Student informaton</legend>
+           <b> First Name:</b><br /><input type="text" name="first_name" size="10" maxlength="8" required placeholder="Shambel" title="place type correct name here"><br />
+            <b>Last Name:</b><br /><input type="text" name="last_name" size="10" maxlenth="8" required placeholder="Abate"><br />
+            <b>User_Id:</b><br /><input type="text" name="user_id" size="15" maxlength="10" required placeholder="160347"><br />
+            <label for="email"><b>Email:</b></label><br />
+            <input type="email" name="email" required placeholder="somebody@gmail.computer"><br />
+          <b>Password:</b><br /><input type="password" name="password" size="20" maxlength="15" required><br />
+           <b>phone_no:</b><br /><input type="tel" required placeholder="09-31-22-45-87" pattern="[0-9]{2}[0-9]{3}[0-9]{3}[0-9]{2}"><br />
+           <input type="submit" value="submit">
+           <input type="reset" value="clear">
+           </fieldset> 
+           </form>   
+          <footer> <b id="copy">&copy;copy right reserved,woldia university</b> </footer>
+</body>
+</html>
